@@ -15,7 +15,7 @@
 
 - **Automated screening and spatial proximity analysis** of carboxyl pairs ($d_{O\cdots O} \le 3.20\,\text{Å}$).
 - **Water burial index ($d_w$)** and microenvironment dielectric shielding ($\varepsilon_{\text{eff}} \approx 2-4$) estimation.
-- **Quantum-mechanical 1D potential energy surface (PES)** and proton transfer simulation with forward, reverse ("əks ağız"), and bidirectional shuttle modes.
+- **Quantum-mechanical 1D potential energy surface (PES)** and proton transfer simulation with forward, reverse (inverted donor-acceptor orientation), and bidirectional shuttle modes.
 - **Suspicious atom audit (`carbox.validate_atom`)** with automated external distance restraints generation for REFMAC5, Servalcat, and Phenix.
 - **Native, zero-dependency topological graph engine (`carbox.graph`)** for macromolecular carboxyl network tracing.
 
@@ -29,7 +29,9 @@
 - `gemmi` (crystallographic core library)
 - `numpy`, `scipy`
 
-### Installing from Source
+### Installing from Source (Pre-Release)
+> **Note:** `carbox-xtal` is currently in pre-release pending manuscript publication and is not yet published on public PyPI. Authorized collaborators install directly from source:
+
 ```bash
 git clone https://github.com/project-carbox/carbox.git
 cd carbox

@@ -29,7 +29,9 @@
 - `gemmi` (kristallografik nüvə kitabxanası)
 - `numpy`, `scipy`
 
-### Mənbə Kodundan Quraşdırma
+### Mənbə Kodundan Quraşdırma (Ön-Buraxılış)
+> **Qeyd:** `carbox-xtal` hazırda elmi məqalə nəşrinə qədər ön-buraxılış mərhələsindədir və ictimai PyPI-də dərc edilməyib. Repozitoriya girişi olan tədqiqatçılar birbaşa mənbə kodundan quraşdıra bilərlər:
+
 ```bash
 git clone https://github.com/project-carbox/carbox.git
 cd carbox
